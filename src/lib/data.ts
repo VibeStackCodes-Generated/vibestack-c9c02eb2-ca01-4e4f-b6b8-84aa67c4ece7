@@ -1,0 +1,108 @@
+import { Task, Column, Assignee } from './types';
+
+export const COLUMNS: Column[] = [
+  { id: 'todo', title: 'To Do', color: 'bg-[var(--color-column-todo)]', dotColor: 'bg-primary' },
+  { id: 'in-progress', title: 'In Progress', color: 'bg-[var(--color-column-progress)]', dotColor: 'bg-[var(--color-medium)]' },
+  { id: 'done', title: 'Done', color: 'bg-[var(--color-column-done)]', dotColor: 'bg-[var(--color-low)]' },
+];
+
+export const ASSIGNEES: Assignee[] = [
+  { id: '1', name: 'Sarah Chen', avatar: 'https://img.vibestack.site/s/woman%20professional%20headshot/200/200' },
+  { id: '2', name: 'Marcus Johnson', avatar: 'https://img.vibestack.site/s/man%20business%20headshot/200/200' },
+  { id: '3', name: 'Emily Rodriguez', avatar: 'https://img.vibestack.site/s/woman%20creative%20headshot/200/200' },
+  { id: '4', name: 'David Kim', avatar: 'https://img.vibestack.site/s/man%20developer%20headshot/200/200' },
+  { id: '5', name: 'Aisha Patel', avatar: 'https://img.vibestack.site/s/woman%20engineer%20headshot/200/200' },
+];
+
+export const INITIAL_TASKS: Task[] = [
+  {
+    id: 'task-1',
+    title: 'Design new landing page',
+    description: 'Create wireframes and high-fidelity mockups for the Q3 marketing campaign landing page.',
+    priority: 'high',
+    assignee: ASSIGNEES[0],
+    columnId: 'todo',
+    createdAt: new Date('2025-04-01'),
+  },
+  {
+    id: 'task-2',
+    title: 'Set up CI/CD pipeline',
+    description: 'Configure GitHub Actions for automated testing and deployment to staging environment.',
+    priority: 'medium',
+    assignee: ASSIGNEES[3],
+    columnId: 'todo',
+    createdAt: new Date('2025-04-02'),
+  },
+  {
+    id: 'task-3',
+    title: 'Write API documentation',
+    description: 'Document all REST endpoints with request/response examples using OpenAPI spec.',
+    priority: 'low',
+    assignee: ASSIGNEES[2],
+    columnId: 'todo',
+    createdAt: new Date('2025-04-03'),
+  },
+  {
+    id: 'task-4',
+    title: 'Implement user authentication',
+    description: 'Build OAuth 2.0 login flow with Google and GitHub providers, including session management.',
+    priority: 'high',
+    assignee: ASSIGNEES[1],
+    columnId: 'in-progress',
+    createdAt: new Date('2025-03-28'),
+  },
+  {
+    id: 'task-5',
+    title: 'Optimize database queries',
+    description: 'Profile and optimize slow PostgreSQL queries identified in the performance audit.',
+    priority: 'medium',
+    assignee: ASSIGNEES[4],
+    columnId: 'in-progress',
+    createdAt: new Date('2025-03-29'),
+  },
+  {
+    id: 'task-6',
+    title: 'Mobile responsive fixes',
+    description: 'Fix layout issues on screens below 768px, especially the navigation and data tables.',
+    priority: 'high',
+    assignee: ASSIGNEES[0],
+    columnId: 'in-progress',
+    createdAt: new Date('2025-03-30'),
+  },
+  {
+    id: 'task-7',
+    title: 'Set up error monitoring',
+    description: 'Integrate Sentry for real-time error tracking and alerting across all environments.',
+    priority: 'medium',
+    assignee: ASSIGNEES[3],
+    columnId: 'done',
+    createdAt: new Date('2025-03-20'),
+  },
+  {
+    id: 'task-8',
+    title: 'Create onboarding flow',
+    description: 'Build a 4-step onboarding wizard for new users with progress indicator and skip option.',
+    priority: 'low',
+    assignee: ASSIGNEES[2],
+    columnId: 'done',
+    createdAt: new Date('2025-03-22'),
+  },
+  {
+    id: 'task-9',
+    title: 'Security audit fixes',
+    description: 'Address all critical and high-severity findings from the Q1 penetration test report.',
+    priority: 'high',
+    assignee: ASSIGNEES[1],
+    columnId: 'done',
+    createdAt: new Date('2025-03-25'),
+  },
+  {
+    id: 'task-10',
+    title: 'Update dependencies',
+    description: 'Upgrade all npm packages to latest stable versions and resolve breaking changes.',
+    priority: 'low',
+    assignee: ASSIGNEES[4],
+    columnId: 'done',
+    createdAt: new Date('2025-03-26'),
+  },
+];
